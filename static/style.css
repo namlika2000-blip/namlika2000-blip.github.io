@@ -60,6 +60,14 @@ main {
   padding: 20px;
 }
 
+.disclosure-short {
+  max-width: 760px;
+  margin: 8px auto 0;
+  padding: 0 20px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
 .disclosure {
   background: #fff8e6;
   border: 1px solid #f0d999;
@@ -67,7 +75,7 @@ main {
   padding: 10px 14px;
   font-size: 0.85rem;
   color: #665200;
-  margin-bottom: 20px;
+  margin: 0 0 10px;
 }
 
 h2.category-title {
@@ -172,3 +180,25 @@ h2.category-title {
 
 .category-list a {
   display: block;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer.site-footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--border);
+}
+
+.updated-at {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
