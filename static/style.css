@@ -1,0 +1,161 @@
+:root {
+  --bg: #f7f7f9;
+  --card-bg: #ffffff;
+  --text: #222;
+  --muted: #666;
+  --accent: #bf0000;
+  --border: #e3e3e6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header.site-header {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 20px;
+}
+
+header.site-header h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+header.site-header h1 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 20px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+}
+
+nav.site-nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+nav.site-nav a:hover {
+  background: var(--bg);
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.disclosure {
+  background: #fff8e6;
+  border: 1px solid #f0d999;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: #665200;
+  margin-bottom: 20px;
+}
+
+h2.category-title {
+  border-left: 5px solid var(--accent);
+  padding-left: 10px;
+  margin-top: 32px;
+}
+
+.item-card {
+  display: flex;
+  gap: 14px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+  align-items: center;
+}
+
+.item-card .rank {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: var(--accent);
+  min-width: 2.4rem;
+  text-align: center;
+}
+
+.item-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.item-card .info {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-card .info a.item-name {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.item-card .info a.item-name:hover {
+  text-decoration: underline;
+}
+
+.item-card .price {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.item-card .meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.category-list {
+  display: grid;
+  gap: 10px;
+}
+
+.category-list a {
+  display: block;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer.site-footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--border);
+}
+
+.updated-at {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
